@@ -10,7 +10,7 @@ redirect_from:
 Greetings! I am Tianyi (Billy) Ma (马天翊), a Ph.D. Student in Computer Science and Engineering at the University of Notre Dame, supervised by [Prof. Yanfang (Fanny) Ye](http://yes-lab.org/).
 Before that, I obtained my M.S. degree from the University of Southern California and my B.S. degree from the University of Colorado Boulder.
 
-My research fields fall in graph/hypergraph Learning and its application with Large Language models. Specifically, I am interested in hypergraph representation learning and contrastive learning. **I am eager to collaborate with fellow researchers. Please feel free to contact me via the email provided below to discuss details.**
+My research fields fall in graph/hypergraph learning and its application with large language models. Specifically, I am interested in hypergraph representation learning and contrastive learning. **I am eager to collaborate with fellow researchers. Please feel free to contact me via the email provided below to discuss details.**
 
 # News
 
@@ -39,7 +39,7 @@ My research fields fall in graph/hypergraph Learning and its application with La
   Jiatan Huang, Zheyuan Zhang, **Tianyi Ma**, Mingchen Li, Yaning Zheng, Yanfang Ye, Chuxu Zhang.\
   [[Paper](https://arxiv.org/abs/2601.18106)]
 - LongDA: Benchmarking LLM Agents for Long-Document Data Analysis\
-  Yiyang Li, Zheyuan Zhang, Tianyi Ma, Zehong Wang, Keerthiram Murugesan, Chuxu Zhang, Yanfang Ye.\
+  Yiyang Li, Zheyuan Zhang, **Tianyi Ma**, Zehong Wang, Keerthiram Murugesan, Chuxu Zhang, Yanfang Ye.\
   [[Paper](https://arxiv.org/abs/2601.02598)] [[Code](https://github.com/Yiyang-Ian-Li/LongDA)]
 - Adaptive Expansion for Hypergraph Learning\
   **Tianyi Ma**, Yiyue Qian, Shinan Zhang, Chuxu Zhang, Yanfang Ye.\
@@ -105,7 +105,7 @@ My research fields fall in graph/hypergraph Learning and its application with La
   Zehong Wang, Zheyuan Zhang, **Tianyi Ma**, Nitesh V Chawla, Chuxu Zhang, Yanfang Ye.\
   [[Paper](https://arxiv.org/abs/2412.16441)] [[Code](https://github.com/Zehong-Wang/GIT)]
 - [**WSDM'25**] Adaptive Graph Enhancement for Imbalanced Multi-relation Graph Learning\
-  **Tianyi Ma**, Yiyue Qian, Chuxu Zhang, Yanfang, Ye. (**co-first author**)\
+  **Tianyi Ma**, Yiyue Qian, Chuxu Zhang, Yanfang Ye. (**co-first author**)\
   [[Paper](https://dl.acm.org/doi/10.1145/3701551.3703553)] [[Code](https://github.com/graphprojects/AD-GSMOTE)]
 - [**NAACL'25**] Can LLMs Convert Graphs to Text-Attributed Graphs?\
   Zehong Wang, Sidney Liu, Zheyuan Zhang, **Tianyi Ma**, Chuxu Zhang, Yanfang Ye.\
@@ -117,13 +117,13 @@ My research fields fall in graph/hypergraph Learning and its application with La
 ## 2024
 
 - [**WWW'24**] Dual-level Hypergraph Contrastive Learning with Adaptive Temperature Enhancement\
-  Yiyue Qian, **Tianyi Ma**, Chuxu Zhang, Yanfang, Ye.\
+  Yiyue Qian, **Tianyi Ma**, Chuxu Zhang, Yanfang Ye.\
   [[Paper](https://dl.acm.org/doi/10.1145/3589335.3651493)] [[Code](https://github.com/graphprojects/HyGCL-AdT)]
 
 ## 2023
 
 - [**ICDM'23**] Hypergraph Contrastive Learning for Drug Trafficking Community Detection\
-  **Tianyi Ma**, Yiyue Qian, Chuxu Zhang, Yanfang, Ye.\
+  **Tianyi Ma**, Yiyue Qian, Chuxu Zhang, Yanfang Ye.\
   [[Paper](https://ieeexplore.ieee.org/document/10415815)] [[Code](https://github.com/GraphResearcher/HyGCL-DC)]
 
 ## Contact

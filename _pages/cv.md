@@ -64,7 +64,7 @@ Service and leadership
   *  Transactions on Big Data.
   *  Discover Data.
   *  Transactions on Dependable and Secure Computing.
-* Outreach Program Judger: 
+* Outreach Program Judge: 
   * Learning Sphere Projects at Northpoint Elementary School, 2024
   * Learning Sphere Projects at Northpoint Elementary School, 2023
 * Teaching Assistant Leader:
