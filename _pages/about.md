@@ -15,6 +15,7 @@ My research fields fall in graph/hypergraph learning and its application with la
 # News
 
 <ul class="news-timeline">
+  <li><span class="news-date">2026.12</span> Four papers are accepted by ICLR'27.</li>
   <li><span class="news-date">2026.11</span> One co-authored paper EvoTaxo is accepted by EACL'27 Findings.</li>
   <li><span class="news-date">2026.08</span> One co-authored paper MDForge is accepted by EMNLP'26.</li>
   <li><span class="news-date">2026.06</span> We release two new preprints on AI for supramolecular chemistry: <strong>SupraBench</strong>, a benchmark for supramolecular chemistry, and <strong>MDForge</strong>, an agentic molecular dynamics pipeline.</li>
